@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A more visible and relevant Drum (Dollu) icon -->
+    <!-- Drum body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,35h48v38h-48z" />
+    <path
+        android:fillColor="#BF360C"
+        android:pathData="M30,35c0,-4 12,-7 24,-7s24,3 24,7v5c0,4 -12,7 -24,7s-24,-3 -24,-7z" />
+    <path
+        android:fillColor="#BF360C"
+        android:pathData="M30,73c0,4 12,7 24,7s24,-3 24,-7v-5c0,4 -12,7 -24,7s-24,-3 -24,-7z" />
+    <!-- Straps -->
+    <path
+        android:strokeColor="#BF360C"
+        android:strokeWidth="2"
+        android:pathData="M35,42L35,73M73,42L73,73M45,47L45,78M63,47L63,78" />
+    <!-- Sticks -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M25,30L45,45M83,30L63,45" />
+</vector>
